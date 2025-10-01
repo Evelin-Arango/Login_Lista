@@ -4,6 +4,8 @@ import Card from './components/Card'
 import SearchInput from './components/Searchinput'
 import Modal from './components/Modal'
 
+
+
 export default function App() {
   const [usuarios, setUsuarios] = useState([])
   const [filtrados, setFiltrados] = useState([])
